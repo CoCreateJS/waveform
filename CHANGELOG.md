@@ -1,3 +1,13 @@
+# [2.0.0](https://github.com/CoCreateJS/waveform/compare/v1.0.0...v2.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([dc9f0c6](https://github.com/CoCreateJS/waveform/commit/dc9f0c65f8590009dc4923a76486fbc7318f1343))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 # 1.0.0 (2026-11-02)
 
 
