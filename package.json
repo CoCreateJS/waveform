@@ -42,12 +42,12 @@
   },
   "main": "./src/index.js",
   "dependencies": {
-    "@cocreate/actions": "^3.0.0",
-    "@cocreate/observer": "^3.0.0",
-    "@cocreate/utils": "^3.0.0"
+    "@cocreate/actions": "^3.0.1",
+    "@cocreate/observer": "^3.0.1",
+    "@cocreate/utils": "^3.1.0"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^3.0.0"
+    "@cocreate/webpack": "^3.0.1"
   },
   "allowScripts": {
     "@cocreate/observer@1.19.0": true,
