@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/waveform",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Declarative audio waveform analysis and visualization for CoCreate using the Web Audio API.",
   "keywords": [
     "waveform",

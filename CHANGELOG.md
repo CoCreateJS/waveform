@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/CoCreateJS/waveform/compare/v2.0.0...v2.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([a4504ef](https://github.com/CoCreateJS/waveform/commit/a4504ef2c3ec6d264757ff82268cd04fa9cd7417))
+
 # [2.0.0](https://github.com/CoCreateJS/waveform/compare/v1.0.0...v2.0.0) (2026-12-04)
 
 
